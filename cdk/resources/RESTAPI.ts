@@ -25,8 +25,6 @@ export class RESTAPI extends Construct {
 		})
 
 		const lambda = new PackedLambdaFn(this, 'lambda', lambdaSource, {
-			// The Node.js 26 runtime exists in Lambda, but is not yet available in the aws-cdk-lib types
-			runtime: new Lambda.Runtime('nodejs26.x', Lambda.RuntimeFamily.NODEJS),
 			timeout: Duration.seconds(1),
 			memorySize: 512,
 			description: 'Handle REST requests',
