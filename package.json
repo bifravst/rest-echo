@@ -50,6 +50,7 @@
     "globals": "17.15.0",
     "husky": "9.1.7",
     "jsonata": "2.3.0",
+    "lint-staged": "17.6.3",
     "typescript": "npm:@typescript/typescript6@6.0.2"
   },
   "lint-staged": {
